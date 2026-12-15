@@ -14,5 +14,6 @@ Mod shop repository for **Planetary Life Mod Manager**.
 |---|---|---|
 | Time speed x50 / x100 | `time_speed_x50_x100-v1.0.0` | Adds x50 and x100 time speed buttons to the planet UI. |
 | Civilizations Unlocked | `civilizations_unlocked-v1.1.0` | Lets a creature with a sapient brain found a city. |
+| Giant Worlds | `giant_worlds-v1.0.0` | Very Big (x2) and Gigantic (x4) planets, changeable moon sizes, multiple moons per planet, systems up to 20 objects. |
 
 Each release asset is a `.zip` with a single mod folder (`mod.json` at its root).
