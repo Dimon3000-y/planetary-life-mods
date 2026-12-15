@@ -14,6 +14,6 @@ Mod shop repository for **Planetary Life Mod Manager**.
 |---|---|---|
 | Time speed x50 / x100 | `time_speed_x50_x100-v1.0.0` | Adds x50 and x100 time speed buttons to the planet UI. |
 | Civilizations Unlocked | `civilizations_unlocked-v1.1.0` | Lets a creature with a sapient brain found a city. |
-| Giant Worlds | `giant_worlds-v1.9.0` | Very Big/Gigantic 512×256 grid, three landscape templates (supercontinent, continents, archipelago), gas giants, moons, 20-object systems, realistic star/orbit scale, Kepler orbital speeds, tall atmosphere, daylight fix, ±10,000 m terrain limits. |
+| Giant Worlds | `giant_worlds-v1.6.0` | Rolled back to v1.6.0: Very Big (x2) and Gigantic (x4) planets, changeable moon sizes, multiple moons, 20-object systems, gas giants with random banded colors, realistic star/orbit scale, Kepler-like orbital speeds, star visible from distant planets, tall atmosphere/blue sky, daylight fix, terrain limits ±10,000 m. |
 
 Each release asset is a `.zip` with a single mod folder (`mod.json` at its root).
