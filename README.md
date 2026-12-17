@@ -4,7 +4,7 @@ Mod shop repository for **Planetary Life Mod Manager**.
 
 ## How to install mods
 
-1. Download Planetary Life Mod Manager v1.1.4 or newer: https://github.com/Dimon3000-y/planetary-life-mod-manager/releases/latest
+1. Download Planetary Life Mod Manager v1.1.5 or newer: https://github.com/Dimon3000-y/planetary-life-mod-manager/releases/latest
 2. Start the game, open **Mods → Mod shop**. The shop is already connected to `Dimon3000-y/planetary-life-mods` (fixed in the loader).
 3. Press **Install** on any release you want — the mod is downloaded and hot-loaded immediately.
 
